@@ -5,7 +5,10 @@
 ## lista de funciones utiles
 
 `int id_tabla(char *)`
-devuelve si la cadena recibida pertenece a alguna tabla dentro de la base de datos.
 
+recibe un puntero a caracteres, devuelve un numero si la cadena recibida pertenece a alguna tabla dentro de la base de datos. -1 en caso de error.
+***
 `int id_comando(char **)`
-recibe (idealmente argv) y evalua cual comando debe ejecutarse.
+
+recibe un puntero de punteros a caracteres (idealmente argv) y evalua cual comando debe ejecutarse. -1 en caso de error error
+***
